@@ -1,11 +1,4 @@
-| Resource | Site  | Link | Purpose |
-| -------- | ----  | ---- | ------- |
-| Jupyter  | ...   | [Link](https://jupyter.org/) | Overarching project
-
-
-
-
-* # [Link](https://jupyter.org/)
+* # [Jupyter](https://jupyter.org/)
 
 * # [Executable Books Project](https://executablebooks.org/en/latest/)
 
