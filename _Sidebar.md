@@ -8,7 +8,7 @@
 
 # ![BinderHub](https://binderhub.readthedocs.io/en/latest/_static/logo.png)
 
-# [![MyST][(https://myst-parser.readthedocs.io/en/latest/_static/logo-wide.svg)][(https://myst-parser.readthedocs.io/en/latest/]
+# [![MyST][https://myst-parser.readthedocs.io/en/latest/_static/logo-wide.svg][(https://myst-parser.readthedocs.io/en/latest/]
 
 
 [![alt text][image]][hyperlink]
