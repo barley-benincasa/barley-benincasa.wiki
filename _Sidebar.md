@@ -6,10 +6,6 @@
 
 # [Jupyter Book](https://jupyterbook.org/en/stable/intro.html)
 
-# ![BinderHub](https://binderhub.readthedocs.io/en/latest/_static/logo.png)
+# [![BinderHub](https://binderhub.readthedocs.io/en/latest/_static/logo.png)](https://binderhub.readthedocs.io/en/latest)
 
-# [![MyST][https://myst-parser.readthedocs.io/en/latest/_static/logo-wide.svg]][https://myst-parser.readthedocs.io/en/latest/]
-
-
-
-[![alt text][image]][hyperlink]
+# [![MyST](https://myst-parser.readthedocs.io/en/latest/_static/logo-wide.svg)](https://myst-parser.readthedocs.io/en/latest/)
